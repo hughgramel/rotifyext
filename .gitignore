@@ -1,0 +1,9 @@
+# Local configuration with actual API keys
+config.local.js
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
